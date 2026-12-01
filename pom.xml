@@ -32,7 +32,7 @@
         <compiler-plugin.version>3.16.0</compiler-plugin.version>
         <detekt.version>1.23.8</detekt.version>
         <git-commit-id.version>10.0.1</git-commit-id.version>
-        <jreleaser-maven-plugin.version>1.26.0</jreleaser-maven-plugin.version>
+        <jreleaser-maven-plugin.version>1.27.0</jreleaser-maven-plugin.version>
         <ktlint-maven-plugin.version>3.7.1</ktlint-maven-plugin.version>
         <maven-antrun-plugin.version>3.2.0</maven-antrun-plugin.version>
         <maven-assembly-plugin.version>3.8.0</maven-assembly-plugin.version>
@@ -44,7 +44,7 @@
         <ret-plugin.version>0.2.4</ret-plugin.version>
         <skipITs>true</skipITs>
         <surefire-plugin.version>3.6.1</surefire-plugin.version>
-        <versions-maven-plugin.version>2.23.0</versions-maven-plugin.version>
+        <versions-maven-plugin.version>2.25.3</versions-maven-plugin.version>
     </properties>
 
     <modules>
